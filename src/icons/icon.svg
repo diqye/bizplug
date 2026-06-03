@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#F57C00"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- 圆脸 -->
+  <circle cx="64" cy="68" r="36" fill="#fff"/>
+  <!-- 左眼 -->
+  <ellipse cx="50" cy="62" rx="7" ry="8" fill="#F57C00"/>
+  <ellipse cx="52" cy="59" rx="3" ry="3" fill="#fff"/>
+  <!-- 右眼 -->
+  <ellipse cx="78" cy="62" rx="7" ry="8" fill="#F57C00"/>
+  <ellipse cx="80" cy="59" rx="3" ry="3" fill="#fff"/>
+  <!-- 鼻子 -->
+  <ellipse cx="64" cy="76" rx="2.5" ry="2" fill="#F57C00"/>
+  <!-- 嘴 -->
+  <path d="M58 90 Q64 96 70 90" fill="none" stroke="#F57C00" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 猫耳左 -->
+  <path d="M36 40 L28 14 L52 32 Z" fill="#fff"/>
+  <!-- 猫耳右 -->
+  <path d="M92 40 L100 14 L76 32 Z" fill="#fff"/>
+</svg>
